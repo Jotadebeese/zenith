@@ -143,8 +143,6 @@ func handleConnection(conn net.Conn, storage *Storage) {
 				conn.Write(fmt.Appendf(nil, "$%d\r\n%s\r\n", len(match.Val), match.Val))
 			}
 
-			
-
 		default:
 			conn.Write(fmt.Appendf(nil, "-ERR unknown command '%s'\r\n", command))
 		}
